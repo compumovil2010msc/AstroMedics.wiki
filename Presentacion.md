@@ -12,7 +12,7 @@
                Foto
           </td>
           <td>
-               ![image](https://user-images.githubusercontent.com/43752006/75633365-20d04000-5bd2-11ea-8528-843b267b59bb.png)
+               <image src="https://user-images.githubusercontent.com/43752006/75633365-20d04000-5bd2-11ea-8528-843b267b59bb.png">
           </td>
      </tr>
      <tr>
