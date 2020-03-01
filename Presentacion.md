@@ -85,7 +85,7 @@
                Nombre
           </td>
           <td>
-               Oscar Alberto Salamanca Chacón 
+               Carlos Jaime Cobaleda Cruz 
           </td>
      </tr>
      <tr>
