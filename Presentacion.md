@@ -12,7 +12,7 @@
                Foto
           </td>
           <td>
-               <image src="https://user-images.githubusercontent.com/43752006/75633365-20d04000-5bd2-11ea-8528-843b267b59bb.png"/>
+               <img src="https://user-images.githubusercontent.com/43752006/75633365-20d04000-5bd2-11ea-8528-843b267b59bb.png" width="200px" height="200px"/>
           </td>
      </tr>
      <tr>
@@ -40,6 +40,7 @@
                Foto
           </td>
           <td>
+               <img src="https://user-images.githubusercontent.com/43752006/75633421-93d9b680-5bd2-11ea-9a78-5a39e492b968.jpg" width="200px" height="200px"/>
           </td>
      </tr>
      <tr>
@@ -67,6 +68,7 @@
                Foto
           </td>
           <td>
+               <img src="https://user-images.githubusercontent.com/43752006/75633422-95a37a00-5bd2-11ea-81b7-537f048fe53f.png" width="200px" height="200px"/>
           </td>
      </tr>
      <tr>
@@ -94,6 +96,7 @@
                Foto
           </td>
           <td>
+               <img src="https://user-images.githubusercontent.com/43752006/75633423-963c1080-5bd2-11ea-8e13-cebf90ea991d.jpg" width="200px" height="200px"/>
           </td>
      </tr>
      <tr>
