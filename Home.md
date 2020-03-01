@@ -1,3 +1,23 @@
+<h1>Proyecto</h1>
+<table>
+     <tr>
+          <td>
+               Nombre del grupo
+          </td>
+          <td>
+               Gang Of Four 
+          </td>
+     </tr>
+     <tr>
+          <td>
+               Nombre del proyecto
+          </td>
+          <td>
+               AstroMedics
+          </td>
+     </tr>
+</table>
+<h1>Integrantes</h1>
 <table>
      <tr>
           <td>
