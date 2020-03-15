@@ -24,34 +24,6 @@
                Nombre
           </td>
           <td>
-               Oscar Alberto Salamanca Chacón 
-          </td>
-     </tr>
-     <tr>
-          <td>
-               Foto
-          </td>
-          <td>
-               <img src="https://user-images.githubusercontent.com/43752006/75633365-20d04000-5bd2-11ea-8528-843b267b59bb.png" width="200px" height="200px"/>
-          </td>
-     </tr>
-     <tr>
-          <td>
-               Mini Biografía 
-          </td>
-          <td>
-               Ingeniero aeronáutico egresado de la universidad de San Buenaventura y estudiante de la maestría en ingeniería de sistemas y computación en la Pontificia Universidad Javeriana. Actualmente tengo 24 años y he trabajado en el desarrollo de aeronaves no tripuladas para la CIAC (Corporación de la industria aeronáutica colombiana), dentro de mis labores estuvo la elaboración de los sistemas de control de la aeronave y la GCS (Ground Control Station) con la cual la fuerza aérea puede realizar tácticas de inteligencia y reconocimiento militar. 
-          </td>
-     </tr>
-</table>
-<br/>
-<br/>
-<table>
-     <tr>
-          <td>
-               Nombre
-          </td>
-          <td>
                Daniel Hamilton-Smith Santa Cruz 
           </td>
      </tr>
@@ -69,6 +41,36 @@
           </td>
           <td>
                Estudiante de pregrado de ingeniería de sistemas en la universidad Javeriana, con énfasis en sistemas inteligentes y desarrollo de software. 
+          </td>
+     </tr>
+</table>
+<br/>
+<br/>
+<table>
+     <tr>
+          <td>
+               Nombre
+          </td>
+          <td>
+               Carlos Jaime Cobaleda Cruz 
+          </td>
+     </tr>
+     <tr>
+          <td>
+               Foto
+          </td>
+          <td>
+               <img src="https://user-images.githubusercontent.com/43752006/75633423-963c1080-5bd2-11ea-8e13-cebf90ea991d.jpg" width="200px" height="200px"/>
+          </td>
+     </tr>
+     <tr>
+          <td>
+               Mini Biografía 
+          </td>
+          <td>
+               Nací el 8 de mayo de 1996, hijo de Carlos Oseas Cobaleda Cobaleda y Aura Yolanda Cruz Bravo, ambos ingenieros de sistemas. 
+Estudie mi primaria y secundaria en el colegio Cafam y en el Gimnasio Los Alerces, culminando mi educación básica en el año 2012. Soy egresado con honores de la Universidad Libre como ingeniero de sistemas y actualmente curso la maestría en ingeniería de sistemas en la Pontificia Universidad Javeriana.
+Laboralmente tengo experiencia como desarrollador, bajo el nombre de diferentes cargos, en DocManager Solutions, el banco AV Villas y la Universidad de La Salle. 
           </td>
      </tr>
 </table>
@@ -108,7 +110,7 @@
                Nombre
           </td>
           <td>
-               Carlos Jaime Cobaleda Cruz 
+               Oscar Alberto Salamanca Chacón 
           </td>
      </tr>
      <tr>
@@ -116,7 +118,7 @@
                Foto
           </td>
           <td>
-               <img src="https://user-images.githubusercontent.com/43752006/75633423-963c1080-5bd2-11ea-8e13-cebf90ea991d.jpg" width="200px" height="200px"/>
+               <img src="https://user-images.githubusercontent.com/43752006/75633365-20d04000-5bd2-11ea-8528-843b267b59bb.png" width="200px" height="200px"/>
           </td>
      </tr>
      <tr>
@@ -124,9 +126,7 @@
                Mini Biografía 
           </td>
           <td>
-               Nací el 8 de mayo de 1996, hijo de Carlos Oseas Cobaleda Cobaleda y Aura Yolanda Cruz Bravo, ambos ingenieros de sistemas. 
-Estudie mi primaria y secundaria en el colegio Cafam y en el Gimnasio Los Alerces, culminando mi educación básica en el año 2012. Soy egresado con honores de la Universidad Libre como ingeniero de sistemas y actualmente curso la maestría en ingeniería de sistemas en la Pontificia Universidad Javeriana.
-Laboralmente tengo experiencia como desarrollador, bajo el nombre de diferentes cargos, en DocManager Solutions, el banco AV Villas y la Universidad de La Salle. 
+               Ingeniero aeronáutico egresado de la universidad de San Buenaventura y estudiante de la maestría en ingeniería de sistemas y computación en la Pontificia Universidad Javeriana. Actualmente tengo 24 años y he trabajado en el desarrollo de aeronaves no tripuladas para la CIAC (Corporación de la industria aeronáutica colombiana), dentro de mis labores estuvo la elaboración de los sistemas de control de la aeronave y la GCS (Ground Control Station) con la cual la fuerza aérea puede realizar tácticas de inteligencia y reconocimiento militar. 
           </td>
      </tr>
 </table>
