@@ -16,4 +16,9 @@
                Paciente
           </td>
      </tr>
+     <tr>
+          <td colspan=2>
+               Actor
+          </td>
+     </tr>
 </table>
