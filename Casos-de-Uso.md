@@ -153,3 +153,47 @@
           </td>
      </tr>
 </table>
+<br />
+<br />
+<table>
+     <tr>
+          <td width=20%>
+               Caso de uso 5
+          </td>
+          <td>
+               Agendamiento de cita 
+          </td>
+     </tr>
+     <tr>
+          <td>
+               Actor
+          </td>
+          <td>
+               Paciente
+          </td>
+     </tr>
+     <tr>
+          <td colspan=2>
+               Al estar en la agenda y dar click en el boton de nueva consulta, se mostrará la pagina de solicitud de consulta, en donde deberá realizar los siguientes pasos.
+<br /> - Seleccionar la ubicación donde se tomara la consulta.
+<br /> - Seleccionar el tipo de consulta (fonoaudiologia, fisioterapia o psicologia) y un rango de fechas para la búsqueda de consultas.
+<br /> - Seleccionar el especialista con el que desea tomar la consulta.
+<br /> - Aceptar la consulta.
+     </tr>
+     <tr>
+          <td>
+               Precondicion
+          </td>
+          <td>
+               Caso de uso 1, inicio de sesión.
+          </td>
+     </tr>
+     <tr>
+          <td>
+               Flujo alternativo 1
+          </td>
+          <td>
+               Si el usuario realiza el proceso de ingreso de correo, usuario y clave, pero no contesta las preguntas de valoración, el registro queda anulado.
+          </td>
+     </tr>
+</table>
