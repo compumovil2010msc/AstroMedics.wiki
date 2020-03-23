@@ -130,3 +130,84 @@ Laboralmente tengo experiencia como desarrollador, bajo el nombre de diferentes 
           </td>
      </tr>
 </table>
+<h1>CANVAS</h1>
+<table>
+     <tr>
+          <td rowspan=2 colspan=2 width=20% valign="top">
+               <b>Problema</b><br /><br />
+
+<b>Terapeuta</b><br /><br />
+•	Malas condiciones laborales al realizar consultas externas (domicilios) a través de un IPS.<br />
+•	Falta de trazabilidad (historia clínica) a la hora de abordar un nuevo paciente.<br />
+•	Incapacidad de ofrecer continuidad terapéutica al paciente en caso de decidir terminar un tratamiento.<br />
+
+<b>Cliente</b><br /><br />
+•	El servicio ofrecido por los IPS puede no satisfacer las necesidades de los clientes.<br />
+•	Necesidad ocasional de un terapeuta (Lesión, duelo por fallecimiento, etc.)<br />
+          </td>
+          <td colspan=2 width=20% valign="top">
+               <b>Solución</b><br /><br />
+
+•	Plataforma móvil que permita crear una conexión entre los terapeutas y los pacientes.<br />
+•	ASTROMEDICS solo funcionara como un intermediario entre el terapeuta y el paciente, además de servir como repositorio de información para la generación de un historial medico propio<br />
+          </td>
+          <td rowspan=2 colspan=2 width=20% valign="top">
+               <b>Propuesta de Valor</b><br /><br />
+
+•	Plataforma que permita a los terapeutas independientes encontrar pacientes en una zona específica, sin la necesidad de ofrecer sus servicios a través de empresas con condiciones laborales inaceptables.<br />
+•	Plataforma que permita a los pacientes encontrar terapeutas profesionales que realicen consultas a domicilio.<br />
+          </td>
+          <td colspan=2 width=20% valign="top">
+               <b>Relación Con Los Clientes</b><br /><br />
+
+•	La plataforma solo servirá de intermediadora entre terapeutas y pacientes.<br />
+          </td>
+          <td rowspan=2 colspan=2 width=20% valign="top">
+               <b>Segmentos de clientes</b><br /><br />
+
+•	Inicialmente se prestará el servicio en chico alto.<br />
+•	Terapeutas independientes o con contratos activos, pero con disponibilidad horaria.<br />
+•	Pacientes o acudientes con necesidades terapéuticas, tales como, fonoaudiología, psicología o fisioterapia.<br />
+•	No se fija una edad específica para los pacientes.<br />
+•	Pacientes no satisfechos con los servicios ofrecidos por el IPS, y que necesiten encontrar terapeutas independientes.<br />
+          </td>
+     </tr>
+     <tr>
+          <td colspan=2 valign="top">
+              <b>Actividades Clave<b/><br /><br />
+
+<b>Desarrollo de la aplicación</b><br /><br />
+•	Levantamiento de requerimientos.<br />
+•	Diseño arquitectónico de la aplicación.<br />
+•	Construcción de la solución informática. <br />
+•	Validación y verificación de la aplicación.<br />
+•	Despliegue de la aplicación.<br />
+
+<b>Mantenimiento, monitoreo y soporte</b><br /><br />
+•	Identificación de costos promedio por zona.<br />
+•	Constante identificación de nuevos terapeutas y pacientes.<br />
+•	Publicidad para dar visibilidad a la plataforma.<br />
+          </td>
+          <td colspan=2 valign="top">
+               <b>Canales</b><br /><br />
+ 
+•	Redes sociales, Anuncios en buscadores, Anuncios de YouTube.<br />
+•	Voz a voz (Testimonios)<br />
+•	Página web propia. <br />
+         </td>
+     </tr>
+     <tr>
+          <td colspan=5 valign="top">
+               <b>Estructura de costos</b><br /><br />
+ 
+•	Servidores, APIS GOOGLE, publicidad.<br />
+•	Infraestructura on premise o en la nube.<br />
+•	Licencia de desarrollador, Salarios (Desarrolladores).<br />
+          </td>
+          <td colspan=5 valign="top">
+               <b>Fuentes de Ingreso</b><br /><br />
+
+•	Cobro de comisión por consulta.<br />
+          </td>
+     </tr>
+</table>
