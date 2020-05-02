@@ -24,34 +24,6 @@
                Nombre
           </td>
           <td>
-               Daniel Hamilton-Smith Santa Cruz 
-          </td>
-     </tr>
-     <tr>
-          <td>
-               Foto
-          </td>
-          <td>
-               <img src="https://user-images.githubusercontent.com/43752006/75633421-93d9b680-5bd2-11ea-9a78-5a39e492b968.jpg" width="200px" height="200px"/>
-          </td>
-     </tr>
-     <tr>
-          <td>
-               Mini Biografía 
-          </td>
-          <td>
-               Estudiante de pregrado de ingeniería de sistemas en la universidad Javeriana, con énfasis en sistemas inteligentes y desarrollo de software. 
-          </td>
-     </tr>
-</table>
-<br/>
-<br/>
-<table>
-     <tr>
-          <td>
-               Nombre
-          </td>
-          <td>
                Carlos Jaime Cobaleda Cruz 
           </td>
      </tr>
@@ -99,6 +71,34 @@ Laboralmente tengo experiencia como desarrollador, bajo el nombre de diferentes 
           </td>
           <td>
                Actualmente tengo 25 años, egresado de la Universidad Sergio Arboleda del programa ingeniería de sistemas y telecomunicaciones en el año 2018. Ahora mismo me desempeño en Experian como líder de desarrollo, principalmente con tecnologías full-stack java-angular, Spring boot y REST microservices. 
+          </td>
+     </tr>
+</table>
+<br/>
+<br/>
+<table>
+     <tr>
+          <td>
+               Nombre
+          </td>
+          <td>
+               Daniel Hamilton-Smith Santa Cruz 
+          </td>
+     </tr>
+     <tr>
+          <td>
+               Foto
+          </td>
+          <td>
+               <img src="https://user-images.githubusercontent.com/43752006/75633421-93d9b680-5bd2-11ea-9a78-5a39e492b968.jpg" width="200px" height="200px"/>
+          </td>
+     </tr>
+     <tr>
+          <td>
+               Mini Biografía 
+          </td>
+          <td>
+               Estudiante de pregrado de ingeniería de sistemas en la universidad Javeriana, con énfasis en sistemas inteligentes y desarrollo de software. 
           </td>
      </tr>
 </table>
