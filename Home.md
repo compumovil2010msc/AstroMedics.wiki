@@ -102,31 +102,3 @@ Laboralmente tengo experiencia como desarrollador, bajo el nombre de diferentes 
           </td>
      </tr>
 </table>
-<br/>
-<br/>
-<table>
-     <tr>
-          <td>
-               Nombre
-          </td>
-          <td>
-               Oscar Alberto Salamanca Chacón 
-          </td>
-     </tr>
-     <tr>
-          <td>
-               Foto
-          </td>
-          <td>
-               <img src="https://user-images.githubusercontent.com/43752006/75633365-20d04000-5bd2-11ea-8528-843b267b59bb.png" width="200px" height="200px"/>
-          </td>
-     </tr>
-     <tr>
-          <td>
-               Mini Biografía 
-          </td>
-          <td>
-               Ingeniero aeronáutico egresado de la universidad de San Buenaventura y estudiante de la maestría en ingeniería de sistemas y computación en la Pontificia Universidad Javeriana. Actualmente tengo 24 años y he trabajado en el desarrollo de aeronaves no tripuladas para la CIAC (Corporación de la industria aeronáutica colombiana), dentro de mis labores estuvo la elaboración de los sistemas de control de la aeronave y la GCS (Ground Control Station) con la cual la fuerza aérea puede realizar tácticas de inteligencia y reconocimiento militar. 
-          </td>
-     </tr>
-</table>
